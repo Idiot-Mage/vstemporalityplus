@@ -1,0 +1,11 @@
+[
+  {
+    "op": "add",
+    "path": "/server/behaviors/-",
+    "value": {
+      "code": "temporalHandler"
+    },
+    "file": "game:entities/humanoid/player.json",
+    "side": "Server"
+  }
+]

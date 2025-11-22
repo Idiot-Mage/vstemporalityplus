@@ -1,0 +1,14 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "temporalityplus",
+    "name": "Temporality Plus",
+    "authors": [
+        "IdiotMage"
+    ],
+    "description": "Instability Rework",
+    "version": "0.0.2",
+    "dependencies": {
+        "game": "1.21.0"
+    }
+}

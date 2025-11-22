@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "a1hLWSRwtrZ2IdeS8WNe6LOPbuKKp6g7FLvY94O3fAxVUw1gy8vnghDTUWcYjZxgIWC95P8PBZabamaP3JXEIA==",
+  "success": true,
+  "projectFilePath": "/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj",
+  "expectedPackageFiles": [
+    "/home/zero/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.20/microsoft.aspnetcore.app.ref.8.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}

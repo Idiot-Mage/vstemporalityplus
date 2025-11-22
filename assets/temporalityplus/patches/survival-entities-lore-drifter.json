@@ -1,0 +1,21 @@
+[
+	{
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value" :{"code":"temporalRust"},
+		"file":"game:entities/lore/drifter.json",
+		"side":"server"
+	},
+    {
+        "op": "replace",
+        "path": "/attributes/onDeathStabilityRecoveryByType",
+        "value": {
+            "*-normal": 0.01,
+            "*-deep": 0.02,
+            "*-tainted": 0.05,
+            "*-corrupt": 0.15,
+            "*-nightmare": 0.35
+        },
+        "file":"game:entities/lore/drifter.json"
+    }
+]

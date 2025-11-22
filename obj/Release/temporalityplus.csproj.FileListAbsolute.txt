@@ -1,0 +1,13 @@
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/modinfo.json
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/temporalityplus.deps.json
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/temporalityplus.dll
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/temporalityplus.pdb
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.csproj.AssemblyReference.cache
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.GeneratedMSBuildEditorConfig.editorconfig
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.AssemblyInfoInputs.cache
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.AssemblyInfo.cs
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.csproj.CoreCompileInputs.cache
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.dll
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/refint/temporalityplus.dll
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.pdb
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/ref/temporalityplus.dll

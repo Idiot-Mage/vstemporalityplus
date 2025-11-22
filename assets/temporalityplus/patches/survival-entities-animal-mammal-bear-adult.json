@@ -1,0 +1,71 @@
+[
+  {
+    "op": "replace",
+    "path": "/server/behaviors/9/aitasks/4",
+    "file": "game:entities/animal/mammal/bear-adult.json",
+    "side": "Server",
+    "value": {
+        code: "meleeattack",
+        priority: 1.5,
+        entityCodes: ["player", "chicken-*", "hare-*", "fox-*", "raccoon-*", "pig-*", "sheep-*", "deer-*", "goat-*","drifter-*","wolf-*","shiver-*","bowtorn-*"],
+        damageByType: {
+            "bear-black-*": 10,
+            "bear-brown-*": 12,
+            "bear-sun-*": 4,
+            "bear-panda-*": 8,
+            "bear-polar-*": 16
+        },
+        damageTier: 2,
+        damageType: "SlashingAttack",
+        damage: 15,
+        minDist: 2,
+        minVerDist: 1.5,
+        slot: 1,
+        mincooldown: 1500, 
+        maxcooldown: 1500, 
+        attackDurationMs: 800,
+        damagePlayerAtMs: 500,
+        animation: "Attack",
+        animationSpeed: 1,
+        sound: "creature/bear/attack"
+    },
+  },
+  {
+    "op": "replace",
+    "path": "/server/behaviors/9/aitasks/3",
+    "file": "game:entities/animal/mammal/bear-adult.json",
+    "side": "Server",
+    "value": {
+        code: "seekentity",
+        priority: 1.6,
+        // Empty entity codes list means it will not actively seek creatures, but will still execute retaliatory attacks
+        entityCodesByType: {
+            "bear-panda-*": [],
+            "bear-sun-*": [],
+            "*": ["player", "chicken-*", "hare-*", "fox-*", "raccoon-*", "pig-*", "sheep-*", "deer-*", "goat-*","drifter-*","wolf-*","shiver-*","bowtorn-*"]
+        },
+        extraTargetDistance: 0.5,
+        seekingRange: 20,
+        belowTempSeekingRange: 25,
+        belowTempThreshold: -10,
+        animation: "Run",
+        sound: "creature/bear/aggro",
+        whenNotInEmotionState: "saturated",
+        animationSpeedByType: {
+            "bear-sun-*": 2.3,
+            "bear-panda-*": 1.9,
+            "bear-polar-*": 1.8,
+            "bear-brown-*": 2,
+            "bear-black-*": 2
+        },
+        movespeedByType: {
+            "bear-sun-*": 0.025,
+            "bear-panda-*": 0.025,
+            "bear-black-*": 0.04,
+            "bear-brown-*": 0.055,
+            "bear-polar-*": 0.06
+        }
+    }
+    }
+					
+]

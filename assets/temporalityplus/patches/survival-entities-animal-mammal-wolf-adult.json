@@ -1,0 +1,49 @@
+[
+  {
+    "op": "replace",
+    "path": "/server/behaviors/10/aitasks/1",
+    "file": "game:entities/animal/mammal/wolf-adult.json",
+    "side": "Server",
+    "value":
+        {
+            code: "meleeattack",
+            entityCodes: ["deer-*", "gazelle-*", "sheep-bighorn-baby-*", "goat-*", "player","drifter-*","bear-*","shiver-*","bowtorn-*"],
+            priority: 2.1,
+            damage: 8,
+            damageTier: 2,
+            damageType: "SlashingAttack",
+            slot: 1,
+            mincooldown: 500, 
+            maxcooldown: 1500, 
+            attackDurationMs: 1200,
+            damagePlayerAtMs: 900,
+            animation: "attack-withwindup",
+            animationSpeed: 1.5,
+            sound: "creature/wolf/attack"
+        }
+    },
+    {
+        "op": "replace",
+        "path": "/server/behaviors/10/aitasks/6",
+        "file": "game:entities/animal/mammal/wolf-adult.json",
+        "side": "Server",
+        "value":	{
+                code: "seekentity",
+                entityCodes: ["player", "chicken-*", "gazelle-*", "goat-*", "sheep-bighorn-baby-*", "pig-eurasian-baby-*", "hare-*", "deer-*", "raccoon-*","drifter-*","bear-*","shiver-*","bowtorn-*"],
+                priority: 1.5,
+                movespeed: 0.045,
+                seekingRange: 15,
+                
+                belowTempSeekingRange: 25,
+                belowTempThreshold: -5,
+                
+                animation: "Canter",
+                leapAtTarget: true,
+                leapAnimation: null,
+                animationSpeed: 1.5,
+                leapChance: 0.01,
+                sound: "creature/wolf/growl",
+                whenNotInEmotionState: "saturated"
+            }
+    }
+]

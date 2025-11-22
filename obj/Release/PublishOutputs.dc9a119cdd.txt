@@ -1,0 +1,4 @@
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/publish/modinfo.json
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/publish/temporalityplus.dll
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/publish/temporalityplus.deps.json
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/publish/temporalityplus.pdb
