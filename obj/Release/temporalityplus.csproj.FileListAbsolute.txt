@@ -7,6 +7,7 @@
 /run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.AssemblyInfoInputs.cache
 /run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.AssemblyInfo.cs
 /run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.csproj.CoreCompileInputs.cache
+/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.sourcelink.json
 /run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.dll
 /run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/refint/temporalityplus.dll
 /run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.pdb

@@ -48,9 +48,11 @@ public class EntityBehaviorTemporalPlus : EntityBehavior{
             }
             
             if(stormData.nowStormActive){
-                stab.TempStabChangeVelocity -= amount;
+                stab.TempStabChangeVelocity-=amount;
+                if(temporalityplusModSystem.config.enableWraith){
+                    spawnTimer++;
+                }
                 
-                spawnTimer++;
                 if(spawnTimer>=2000){
                     spawnTimer=0;
                     if(RandomNumberGenerator.GetInt32(2)==1){

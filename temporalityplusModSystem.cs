@@ -27,10 +27,13 @@ public class temporalityplusModSystem : ModSystem{
 		}
 	}
 	
-	int actualConfigVersion = 1;
+	public static int correct = 4;
+	int actualConfigVersion = correct;
 	public class tpConfig{
-        public int configVersion = 1;
-        public bool rustDamage = true;
+        public int configVersion = correct;
+        public bool rustCreaturesTakeHalfDamage = true;
+        public bool enableWraith = true;
+        public bool betterRiftward = true;
     }
     
     public static tpConfig config;
@@ -226,6 +229,11 @@ public class temporalWraith : EntityBehavior{
             target = entity.World.NearestPlayer(entity.ServerPos.X,entity.ServerPos.Y,entity.ServerPos.Z).Entity;
             updateTime = 0;
         }
+        
+        var stormData = temporalityplusModSystem.tsapi.ModLoader.GetModSystem<SystemTemporalStability>().StormData;
+        if(stormData!=null && !stormData.nowStormActive){
+            entity.Die();
+        }
     }
 }
 
@@ -241,7 +249,7 @@ public class temporalRust : EntityBehavior{
     }
 
     private float reduceDamage(float damage,DamageSource source){
-        if(!temporalityplusModSystem.config.rustDamage){return damage;}
+        if(!temporalityplusModSystem.config.rustCreaturesTakeHalfDamage){return damage;}
         
         Entity causeEntity = source.GetCauseEntity();
         if(causeEntity == null || source.Type==EnumDamageType.Heal){
@@ -282,3 +290,50 @@ public class ModSystemRiftsPatch{
     }
 }
 
+
+[HarmonyPatch(typeof(BlockEntityRiftWard), "Initialize")]
+public class Patch_RiftWard_Initialize{
+    public static void Postfix(BlockEntityRiftWard __instance){
+        if(!temporalityplusModSystem.config.betterRiftward){return;}
+        
+        var field = AccessTools.Field(typeof(BlockEntityRiftWard), "protectionDistance");
+        field.SetValue(__instance, 90);
+    }
+}
+
+[HarmonyPatch(typeof(BlockEntityRiftWard), "OnServerTick")]
+public class Patch_RiftWard_ServerTick{
+        public static void Postfix(BlockEntityRiftWard __instance){
+            if(!temporalityplusModSystem.config.betterRiftward){return;}
+            
+            if(__instance.On){
+                var api = temporalityplusModSystem.tsapi;
+                
+                var riftSystem = api.ModLoader.GetModSystem<ModSystemRifts>();
+                var rifts = riftSystem?.riftsById;
+                if(rifts == null) return;
+                
+                var pos = __instance.Pos.ToVec3d();
+                bool destroyed = false;
+                float r = 85;
+                foreach(var rift in rifts.Values){
+                    if(rift.Position.DistanceTo(pos) > r){continue;}
+                    rift.DieAtTotalHours = api.World.Calendar.TotalHours;
+                    destroyed = true;
+                }
+                if (destroyed){
+                    riftSystem.BroadCastRifts();
+                }
+                
+                r=r/2;
+                foreach(var plr in api.World.AllOnlinePlayers){
+                    var temp = plr.Entity.GetBehavior<EntityBehaviorTemporalStabilityAffected>();
+                    if(temp != null){
+                        if(plr.Entity.ServerPos.DistanceTo(pos)<=r){
+                            temp.OwnStability += 0.0075;
+                        }
+                    }
+                }
+            }
+        }
+}

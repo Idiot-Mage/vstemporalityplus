@@ -16,8 +16,8 @@
             "*-normal": 0.01,
             "*-deep": 0.02,
             "*-tainted": 0.05,
-            "*-corrupt": 0.15,
-            "*-nightmare": 0.35
+            "*-corrupt": 0.10,
+            "*-nightmare": 0.25
         },
         "file":"game:entities/lore/shiver.json"
     },
