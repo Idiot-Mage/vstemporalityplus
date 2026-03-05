@@ -20,7 +20,8 @@ public class EntityBehaviorTemporalPlus : EntityBehavior{
 	public EntityBehaviorTemporalPlus(Entity entity): base(entity){
 	}
 	
-	int spawnTimer = 0;
+	private float spawnTimer = 0;
+    private float timer1 = 0;
 	public override void OnGameTick(float deltaTime){
         if(entity==null){return;}
         
@@ -47,15 +48,19 @@ public class EntityBehaviorTemporalPlus : EntityBehavior{
                 //Mod.Logger.Notification("heavy");
             }
             
+            if(temporalityplusModSystem.config.harderStabilityLoss){
+                amount+=0.065;
+            }
+            
             if(stormData.nowStormActive){
                 stab.TempStabChangeVelocity-=amount;
                 if(temporalityplusModSystem.config.enableWraith){
-                    spawnTimer++;
+                    spawnTimer+=deltaTime;
                 }
                 
-                if(spawnTimer>=2000){
+                if(spawnTimer>=60){
                     spawnTimer=0;
-                    if(RandomNumberGenerator.GetInt32(2)==1){
+                    if(RandomNumberGenerator.GetInt32(2)==1 || RandomNumberGenerator.GetInt32(3)==1){
                         Random r = new Random();
                         EntityProperties type = entity.World.GetEntityType(new AssetLocation("temporalityplus:temporalwraith"));
                         Entity entity2 = entity.World.ClassRegistry.CreateEntity(type);
@@ -72,23 +77,106 @@ public class EntityBehaviorTemporalPlus : EntityBehavior{
                         entity2.Attributes.SetString("origin","worldgen");
                     }
                 }
-            }else if(entity.Pos.Y>temporalityplusModSystem.tsapi.World.SeaLevel-5 && stabAm<0.9f){
+            }else if(stabAm<0.9f){
+                float am2 = 0;
                 switch(rift){
                     case "low":
-                        stab.TempStabChangeVelocity -= 0.02;
+                        am2 = 0.02f;
                     break;
                     case "medium":
-                        stab.TempStabChangeVelocity -= 0.035;
+                        am2 = 0.035f;
                     break;
                     case "high":
-                        stab.TempStabChangeVelocity -= 0.05;
+                        am2 = 0.05f;
                     break;
                     case "veryhigh":
-                        stab.TempStabChangeVelocity -= 0.075;
+                        am2 = 0.075f;
                     break;
                     case "apocalyptic":
-                        stab.TempStabChangeVelocity -= 0.1;
+                        am2 = 0.1f;
                     break;
+                }
+                
+                if(temporalityplusModSystem.config.harderStabilityLoss){
+                    am2 += 0.05f;
+                }
+                
+                if(entity.Pos.Y>temporalityplusModSystem.tsapi.World.SeaLevel-5){
+                    stab.TempStabChangeVelocity -= am2;
+                }else if(temporalityplusModSystem.config.riftWeatherEffectsCaves){
+                    stab.TempStabChangeVelocity -= am2;
+                }
+            }
+        }
+        
+        //compat with class overhauls malefactor
+        if(temporalityplusModSystem.tsapi.ModLoader.IsModEnabled("classoverhaul")){
+            //dont make fun of this if statement pls its like 2am
+            if(entity.WatchedAttributes.GetString("characterClass")=="malefactor" && (rift=="low" || rift=="medium" || rift=="high" || rift=="veryhigh" || rift=="apocalyptic")){
+                stab.TempStabChangeVelocity*=0.5f;
+            }
+        }
+        
+        string[] statId = new string[22]{
+            "walkspeed",
+            "rustyGearDropRate",
+            "miningSpeedMul",
+            "oreDropRate",
+            "armorDurabilityLoss",
+            "animalSeekingRange",
+            "healingeffectivness",
+            "jumpHeightMul",
+            "hungerrate",
+            "meleeWeaponsDamage",
+            "rangedWeaponsAcc",
+            "bowDrawingStrength",
+            "wholeVesselLootChance",
+            "animalLootDropRate",
+            "animalHarvestingTime",
+            "forageDropRate",
+            "mechanicalsDamage",
+            "temporalGearTLRepairCost",
+            "oreLootDropMul",
+            "rangedWeaponsDamage",
+            "vesselContentsDropRate",
+            "wildCropDropRate"
+        };
+        double stability = entity.WatchedAttributes.GetDouble("temporalStability");
+        if(stability<=0.33 && temporalityplusModSystem.config.lowStabilityExtraEffects){
+            timer1 += deltaTime;
+            if(timer1>=5){
+                for(int i=0; i<statId.Length; i++){
+                    float n1 = ((float)RandomNumberGenerator.GetInt32(100)/100)*-1f;
+                    if(RandomNumberGenerator.GetInt32(3)==1){
+                        n1*=-1;
+                    }
+                    
+                    if(statId[i]=="hungerrate"){
+                        n1*=-1;
+                    }
+                    entity.Stats.Set(statId[i],"temporalityplus:rng"+i.ToString(),n1);
+                }
+                
+                timer1=0;
+            }
+        }else{
+            for(int i=0; i<statId.Length; i++){
+                entity.Stats.Set(statId[i],"temporalityplus:rng"+i.ToString(),0);
+            }
+        }
+        
+        EntityPlayer ep = entity as EntityPlayer;
+        IPlayer ip = ep.Player;
+        if(ip!=null){
+            var inv = ip.InventoryManager.GetOwnInventory(GlobalConstants.characterInvClassName);
+            if(inv!=null){
+                var neckSlot = inv[(int)EnumCharacterDressType.Neck];
+                if(neckSlot?.Itemstack?.Collectible?.Code.Path == "clothes-neck-gear-amulet-temporal"){
+                    stab.TempStabChangeVelocity*=0.8f;
+                }
+                
+                if(neckSlot?.Itemstack?.Collectible?.Code.Path == "clothes-neck-gear-amulet-rusty"){
+                    stab.TempStabChangeVelocity*=0.9f;
                 }
             }
         }

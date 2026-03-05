@@ -12,3 +12,17 @@
 /run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/refint/temporalityplus.dll
 /run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.pdb
 /run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/Release/ref/temporalityplus.dll
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/modinfo.json
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/temporalityplus.deps.json
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/temporalityplus.dll
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/temporalityplus.pdb
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.csproj.AssemblyReference.cache
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.GeneratedMSBuildEditorConfig.editorconfig
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.AssemblyInfoInputs.cache
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.AssemblyInfo.cs
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.csproj.CoreCompileInputs.cache
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.sourcelink.json
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.dll
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/Release/refint/temporalityplus.dll
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/Release/temporalityplus.pdb
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/Release/ref/temporalityplus.dll

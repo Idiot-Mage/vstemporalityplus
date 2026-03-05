@@ -1,0 +1,66 @@
+{
+	"editor": {
+		"backDropShape": "",
+		"collapsedPaths": "",
+		"allAngles": false,
+		"entityTextureMode": false,
+		"singleTexture": false,
+		"vsFormatConverted": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"riftbloom.png": [64, 64]
+	},
+	"textures": {
+		"riftbloom.png": "block/riftbloom"
+	},
+	"elements": [
+		{
+			"name": "cube",
+			"from": [6.78125, 5.875, 6.75],
+			"to": [11.78125, 10.875, 11.75],
+			"rotationOrigin": [8.5, 8.375, 7.96875],
+			"faces": {
+				"north": {"texture": "#riftbloom.png", "uv": [0, 16, 6, 22], "autoUv": false, "snapUv": false},
+				"east": {"texture": "#riftbloom.png", "uv": [16, 0, 22, 6], "autoUv": false, "snapUv": false},
+				"south": {"texture": "#riftbloom.png", "uv": [8, 16, 14, 22], "autoUv": false, "snapUv": false},
+				"west": {"texture": "#riftbloom.png", "uv": [16, 8, 22, 14], "autoUv": false, "snapUv": false},
+				"up": {"texture": "#riftbloom.png", "uv": [22, 22, 16, 16], "autoUv": false, "snapUv": false},
+				"down": {"texture": "#riftbloom.png", "uv": [6, 24, 0, 30], "rotation": 180, "autoUv": false, "snapUv": false}
+			}
+		},
+		{
+			"name": "cube",
+			"from": [7.04566, 2.41945, 8.51927],
+			"to": [8.73316, 6.91945, 10.30052],
+			"rotationOrigin": [7.88941, 4.66945, 9.40989],
+			"faces": {
+				"north": {"texture": "#riftbloom.png", "uv": [24, 0, 27, 9], "autoUv": false, "snapUv": false},
+				"east": {"texture": "#riftbloom.png", "uv": [8, 24, 11, 33], "autoUv": false, "snapUv": false},
+				"south": {"texture": "#riftbloom.png", "uv": [12, 24, 15, 33], "autoUv": false, "snapUv": false},
+				"west": {"texture": "#riftbloom.png", "uv": [24, 12, 27, 21], "autoUv": false, "snapUv": false},
+				"up": {"texture": "#riftbloom.png", "uv": [27, 27, 24, 24], "autoUv": false, "snapUv": false},
+				"down": {"texture": "#riftbloom.png", "uv": [31, 0, 28, 3], "rotation": 180, "autoUv": false, "snapUv": false}
+			},
+			"rotationX": 26.68284,
+			"rotationY": -11.91903,
+			"rotationZ": 53.63958
+		},
+		{
+			"name": "cube",
+			"from": [8, 0, 8],
+			"to": [10.375, 6.3125, 10.4375],
+			"rotationOrigin": [21.09375, -0.65625, 16],
+			"faces": {
+				"north": {"texture": "#riftbloom.png", "uv": [0, 0, 3, 13], "autoUv": false, "snapUv": false},
+				"east": {"texture": "#riftbloom.png", "uv": [4, 0, 7, 13], "autoUv": false, "snapUv": false},
+				"south": {"texture": "#riftbloom.png", "uv": [8, 0, 11, 13], "autoUv": false, "snapUv": false},
+				"west": {"texture": "#riftbloom.png", "uv": [12, 0, 15, 13], "autoUv": false, "snapUv": false},
+				"up": {"texture": "#riftbloom.png", "uv": [19, 27, 16, 24], "autoUv": false, "snapUv": false},
+				"down": {"texture": "#riftbloom.png", "uv": [23, 24, 20, 27], "rotation": 180, "autoUv": false, "snapUv": false}
+			}
+		}
+	],
+	"animations": []
+}

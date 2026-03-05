@@ -1,0 +1,11 @@
+{
+	"code": "fauxmateria",
+	"class": "fauxmateria",
+	"creativeinventory": {
+		"general": ["*"]
+	},
+	"texture": {
+		"base": "item/fauxmateria"
+	},
+	"maxstacksize": 8
+}

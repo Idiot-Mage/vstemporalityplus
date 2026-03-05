@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "a1hLWSRwtrZ2IdeS8WNe6LOPbuKKp6g7FLvY94O3fAxVUw1gy8vnghDTUWcYjZxgIWC95P8PBZabamaP3JXEIA==",
+  "dgSpecHash": "9mhFatHsMXMCDTjlIhYVAkZGoF9TuIC9dH1rRv1CUs09DOsPhKUtY+WShTRNuvKlq8wekK8+XrvfSUTPduhSvQ==",
   "success": true,
-  "projectFilePath": "/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj",
+  "projectFilePath": "/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj",
   "expectedPackageFiles": [
-    "/home/zero/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.20/microsoft.aspnetcore.app.ref.8.0.20.nupkg.sha512"
+    "/home/zero/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.22/microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
   ],
   "logs": []
 }

@@ -1,0 +1,4 @@
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/publish/modinfo.json
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/publish/temporalityplus.dll
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/publish/temporalityplus.deps.json
+/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/bin/Release/Mods/mod/publish/temporalityplus.pdb

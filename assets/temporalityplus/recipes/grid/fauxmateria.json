@@ -1,0 +1,11 @@
+[
+	{
+		ingredientPattern: "_H_,HHH,_H_",
+		ingredients: {
+			"H": { type: "item", code: "fauxmateria", quantity: 2}
+		},
+		width: 3,
+		height: 3,
+		output: { type: "item", code: "game:gear-temporal", quantity: 1  }
+	}
+]

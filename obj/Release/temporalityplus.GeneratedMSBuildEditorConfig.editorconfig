@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = temporalityplus
-build_property.ProjectDir = /run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/
+build_property.ProjectDir = /home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 

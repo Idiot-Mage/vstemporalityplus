@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("temporalityplus")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+23a1345f056cd960e9448168d12d0837cff4bf7c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c10c59f9e60e725e081881fb6155d008698d8e8")]
 [assembly: System.Reflection.AssemblyProductAttribute("temporalityplus")]
 [assembly: System.Reflection.AssemblyTitleAttribute("temporalityplus")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

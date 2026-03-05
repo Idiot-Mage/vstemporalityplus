@@ -14,7 +14,7 @@
 	"client": {
 		"renderer": "Shape",
 		"shape": {"base": "entity/land/vswraith"},
-		"texture": {"base": "game:block/metal/tarnished/rusty-iron"},
+		"texture": {"base": "entities/wraith"},
 		"behaviors": [
 			{"code": "interpolateposition"}
 		]

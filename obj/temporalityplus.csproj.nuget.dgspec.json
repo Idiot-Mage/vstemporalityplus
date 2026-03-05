@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj": {}
+    "/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj": {}
   },
   "projects": {
-    "/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj": {
+    "/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj",
+        "projectUniqueName": "/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj",
         "projectName": "temporalityplus",
-        "projectPath": "/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj",
+        "projectPath": "/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/temporalityplus.csproj",
         "packagesPath": "/home/zero/.nuget/packages/",
-        "outputPath": "/run/media/zero/Library/vintagestory/temporalityplus/temporalityplus/obj/",
+        "outputPath": "/home/zero/Mount/nvme2n1p1/vintagestory/temporalityplus/temporalityplus/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/zero/.nuget/NuGet/NuGet.Config"
@@ -51,7 +51,7 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[8.0.20, 8.0.20]"
+              "version": "[8.0.22, 8.0.22]"
             }
           ],
           "frameworkReferences": {
@@ -59,7 +59,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.120/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.122/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
