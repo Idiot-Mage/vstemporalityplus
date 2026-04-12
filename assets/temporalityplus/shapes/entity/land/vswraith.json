@@ -9,21 +9,21 @@
 		"wraith.png": [64, 64]
 	},
 	"textures": {
-		"wraith.png": "blocks/wraith"
+		"wraith.png": "entities/wraith"
 	},
 	"elements": [
 		{
 			"name": "cube",
-			"from": [2.96875, 11.9375, 10.5625],
-			"to": [12.78125, 21.75, 20.375],
-			"rotationOrigin": [7.875, 15.84375, 15.46875],
+			"from": [-2.34375, 11.9375, 2.875],
+			"to": [7.46875, 21.75, 12.6875],
+			"rotationOrigin": [2.5625, 15.84375, 7.78125],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [0, 0, 9.75, 9.75], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [0, 10, 9.75, 19.75], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [10, 0, 19.75, 9.75], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [10, 10, 19.75, 19.75], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [9.75, 29.75, 0, 20], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [29.75, 0, 20, 9.75], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [29.75, 0, 20, 9.75], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationX": 31.90946,
 			"rotationY": 17.5367,
@@ -31,76 +31,76 @@
 		},
 		{
 			"name": "cube",
-			"from": [9.4375, 6, 12.34375],
-			"to": [16.75, 13.3125, 19.65625],
-			"rotationOrigin": [13.09375, 8.65625, 16],
+			"from": [4.125, 6, 4.65625],
+			"to": [11.4375, 13.3125, 11.96875],
+			"rotationOrigin": [7.78125, 8.65625, 8.3125],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [10, 20, 17.25, 27.25], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [20, 10, 27.25, 17.25], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [18, 20, 25.25, 27.25], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [26, 18, 33.25, 25.25], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [33.25, 33.25, 26, 26], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [17.25, 28, 10, 35.25], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [17.25, 28, 10, 35.25], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationZ": 27.5
 		},
 		{
 			"name": "cube",
-			"from": [15.28125, 4.3125, 13.84375],
-			"to": [19.59375, 8.625, 18.15625],
-			"rotationOrigin": [17.4375, 5.46875, 16],
+			"from": [9.96875, 4.3125, 6.15625],
+			"to": [14.28125, 8.625, 10.46875],
+			"rotationOrigin": [12.125, 5.46875, 8.3125],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [28, 10, 32.25, 14.25], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [18, 28, 22.25, 32.25], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [0, 30, 4.25, 34.25], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [30, 0, 34.25, 4.25], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [9.25, 34.25, 5, 30], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [34.25, 5, 30, 9.25], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [34.25, 5, 30, 9.25], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationZ": 47.5
 		},
 		{
 			"name": "cube",
-			"from": [17.59375, 5.0625, 14.0625],
-			"to": [21.46875, 8.9375, 17.9375],
-			"rotationOrigin": [19.53125, 6, 16],
+			"from": [12.28125, 5.0625, 6.375],
+			"to": [16.15625, 8.9375, 10.25],
+			"rotationOrigin": [14.21875, 6, 8.3125],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [34, 19, 38, 23], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [34, 23, 38, 27], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [25, 34, 29, 38], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [34, 27, 38, 31], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [33, 38, 29, 34], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [38, 31, 34, 35], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [38, 31, 34, 35], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationZ": 112.5
 		},
 		{
 			"name": "cube",
-			"from": [11.84375, 5.0625, 10.5],
-			"to": [13.84375, 13.25, 12.5],
-			"rotationOrigin": [12.84375, 9.25, 11.5],
+			"from": [6.53125, 5.0625, 2.8125],
+			"to": [8.53125, 13.25, 4.8125],
+			"rotationOrigin": [7.53125, 9.25, 3.8125],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [23, 28, 25, 36.25], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [18, 33, 20, 41.25], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [20, 33, 22, 41.25], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [34, 10, 36, 18.25], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [22, 20, 20, 18], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationX": 132.5
 		},
 		{
 			"name": "cube",
-			"from": [10.53125, 8.59375, 10.5],
-			"to": [12.53125, 16.78125, 12.5],
-			"rotationOrigin": [11.53125, 12.78125, 11.5],
+			"from": [5.21875, 8.59375, 2.8125],
+			"to": [7.21875, 16.78125, 4.8125],
+			"rotationOrigin": [6.21875, 12.78125, 3.8125],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [23, 28, 25, 36.25], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [18, 33, 20, 41.25], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [20, 33, 22, 41.25], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [34, 10, 36, 18.25], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [22, 20, 20, 18], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationX": 117.98918,
 			"rotationY": -3.84097,
@@ -108,32 +108,32 @@
 		},
 		{
 			"name": "cube",
-			"from": [14.78125, 6.3125, 11.25],
-			"to": [16.78125, 14.5, 13.25],
-			"rotationOrigin": [15.78125, 10.5, 12.25],
+			"from": [9.46875, 6.3125, 3.5625],
+			"to": [11.46875, 14.5, 5.5625],
+			"rotationOrigin": [10.46875, 10.5, 4.5625],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [23, 28, 25, 36.25], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [18, 33, 20, 41.25], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [20, 33, 22, 41.25], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [34, 10, 36, 18.25], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [22, 20, 20, 18], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationX": 67.5,
 			"rotationZ": 40
 		},
 		{
 			"name": "cube",
-			"from": [14.78125, 10.15625, 12.71875],
-			"to": [16.78125, 18.34375, 14.71875],
-			"rotationOrigin": [15.78125, 14.34375, 13.71875],
+			"from": [9.46875, 10.15625, 5.03125],
+			"to": [11.46875, 18.34375, 7.03125],
+			"rotationOrigin": [10.46875, 14.34375, 6.03125],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [23, 28, 25, 36.25], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [18, 33, 20, 41.25], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [20, 33, 22, 41.25], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [34, 10, 36, 18.25], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [22, 20, 20, 18], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationX": 92.94068,
 			"rotationY": 47.24484,
@@ -141,32 +141,32 @@
 		},
 		{
 			"name": "cube",
-			"from": [11.84375, 2.53125, 10.5],
-			"to": [13.84375, 10.71875, 12.5],
-			"rotationOrigin": [12.84375, 6.71875, 11.5],
+			"from": [6.53125, 2.53125, 2.8125],
+			"to": [8.53125, 10.71875, 4.8125],
+			"rotationOrigin": [7.53125, 6.71875, 3.8125],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [23, 28, 25, 36.25], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [18, 33, 20, 41.25], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [20, 33, 22, 41.25], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [34, 10, 36, 18.25], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [22, 20, 20, 18], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationX": 67.5,
 			"rotationZ": -30
 		},
 		{
 			"name": "cube",
-			"from": [7.875, 6.6875, 11.46875],
-			"to": [9.875, 14.875, 13.46875],
-			"rotationOrigin": [8.875, 10.875, 12.46875],
+			"from": [2.5625, 6.6875, 3.78125],
+			"to": [4.5625, 14.875, 5.78125],
+			"rotationOrigin": [3.5625, 10.875, 4.78125],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [23, 28, 25, 36.25], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [18, 33, 20, 41.25], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [20, 33, 22, 41.25], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [34, 10, 36, 18.25], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [22, 20, 20, 18], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationX": 114.89545,
 			"rotationY": 14.24,
@@ -174,16 +174,16 @@
 		},
 		{
 			"name": "cube",
-			"from": [8.03125, 12.65625, 21.59375],
-			"to": [10.03125, 20.84375, 23.59375],
-			"rotationOrigin": [9.03125, 16.84375, 22.59375],
+			"from": [2.71875, 12.65625, 13.90625],
+			"to": [4.71875, 20.84375, 15.90625],
+			"rotationOrigin": [3.71875, 16.84375, 14.90625],
 			"faces": {
 				"north": {"texture": "#wraith.png", "uv": [23, 28, 25, 36.25], "autoUv": false, "snapUv": false},
 				"east": {"texture": "#wraith.png", "uv": [18, 33, 20, 41.25], "autoUv": false, "snapUv": false},
 				"south": {"texture": "#wraith.png", "uv": [20, 33, 22, 41.25], "autoUv": false, "snapUv": false},
 				"west": {"texture": "#wraith.png", "uv": [34, 10, 36, 18.25], "autoUv": false, "snapUv": false},
 				"up": {"texture": "#wraith.png", "uv": [22, 20, 20, 18], "autoUv": false, "snapUv": false},
-				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "autoUv": false, "snapUv": false}
+				"down": {"texture": "#wraith.png", "uv": [24, 18, 22, 20], "rotation": 180, "autoUv": false, "snapUv": false}
 			},
 			"rotationX": -116.01317,
 			"rotationY": 1.40156,

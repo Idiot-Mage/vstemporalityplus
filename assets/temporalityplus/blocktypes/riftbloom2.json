@@ -5,7 +5,7 @@
 		"general":["*"]
 	},
 	"texture": {
-		"base": "blocks/riftbloom2",
+		"base": "block/riftbloom2",
 	},
 	"shape": {
 		"base": "shapes/riftbloom"

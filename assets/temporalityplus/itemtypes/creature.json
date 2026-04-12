@@ -1,0 +1,37 @@
+{
+	"code": "creature",
+	"class": "ItemCreature",
+	"maxstacksize": 64,
+	"variantgroups": [
+		{
+			"code": "type",
+			"states": [
+				"unchained"
+			]
+		}
+	],
+	"shape": { "base": "unchained:entity/humanoid/unchained" },
+		"textures": {
+			"reedrope": {"base":"game:block/cloth/reedrope"},
+		    "fire-red": {"base":"game:block/fire-red"},
+		    "poor": {"base":"game:block/leather/poor"},
+		    "lattice": {"base":"game:block/machine/lattice"},
+		    "rustyglow": {"base":"game:block/machine/statictranslocator/rustyglow"},
+		    "chain-rust": {"base":"game:block/metal/tarnished/chain-rust"},
+		    "rusty-iron": {"base":"game:block/metal/tarnished/rusty-iron"},
+		    "steel": {"base":"game:block/metal/tarnished/steel"},
+		    "charred": {"base":"game:block/wood/charred"}
+		},
+	"creativeinventory": {
+		"general": [ "*" ],
+		"items": [ "*" ],
+		"creatures": [ "*" ]
+	},
+	"materialDensity": 600,
+			"guiTransform": {
+		"translation": { "x": 0, "y": 0, "z": 0 },
+		"rotation": { "x": 170, "y": -38, "z": 0 },
+		"origin": { "x": 0, "y": 2.7, "z": 0 },
+		"scale": 0.76
+	}
+}

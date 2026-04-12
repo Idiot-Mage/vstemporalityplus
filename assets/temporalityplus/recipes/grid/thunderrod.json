@@ -1,0 +1,23 @@
+[
+	{
+		"ingredientPattern":"ACA,ACA, A ",
+		"width":3,
+		"height":3,
+		"ingredients":{
+			"A": {
+				"type":"item",
+				"code": "game:rod-cupronickel"
+			},
+			"C": {
+				"type":"item",
+				"code":"temporalshard"
+			}
+		},
+		"output":{
+			"type":"item",
+			"code":"thunderclaprod",
+			"quantity": 1
+		},
+		"requiresTrait":"knowledge"
+	}
+]

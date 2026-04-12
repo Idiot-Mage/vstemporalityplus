@@ -1,0 +1,267 @@
+{
+	"editor": {
+		"allAngles": false,
+		"entityTextureMode": true
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"tempsword.png": [16, 16]
+	},
+	"textures": {
+		"tempsword.png": "item/tfalx"
+	},
+	"elements": [
+		{
+			"name": "origin",
+			"from": [7.46875, 0, 8.375],
+			"to": [7.46875, 0, 8.375],
+			"rotationOrigin": [7.46875, 0, 8.375],
+			"children": [
+				{
+					"name": "handle",
+					"from": [-9.5, -7.3, -0.3],
+					"to": [-9.5, -7.3, -0.3],
+					"rotationOrigin": [-9.5, -7.3, -0.3],
+					"children": [
+						{
+							"name": "hilt",
+							"from": [4.5, 7.3, -0.7],
+							"to": [4.5, 7.3, -0.7],
+							"rotationOrigin": [4.5, 7.3, -0.7],
+							"children": [
+								{
+									"name": "symbolbase",
+									"from": [1, 0.7, 0.3],
+									"to": [1, 0.7, 0.3],
+									"rotationOrigin": [1, 0.7, 0.3],
+									"children": [
+										{
+											"name": "symbolledge",
+											"from": [1.5, 0, -0.31],
+											"to": [2, 0.6, 1.71],
+											"rotationOrigin": [1.5, 0, -0.35],
+											"uv": [10.5, 8.5],
+											"faces": {
+												"north": {"texture": "#tempsword.png", "uv": [8, 14, 8.5, 14.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#tempsword.png", "uv": [4, 12, 6, 12.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#tempsword.png", "uv": [9, 14, 9.5, 14.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#tempsword.png", "uv": [13, 0, 15, 0.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#tempsword.png", "uv": [13.5, 3, 13, 1], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#tempsword.png", "uv": [13.5, 3, 13, 5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "symboledge1",
+											"from": [2, 0, -0.31],
+											"to": [2.5, 0.6, 0.19],
+											"rotationOrigin": [2, 0, -0.35],
+											"uv": [0, 8],
+											"faces": {
+												"north": {"texture": "#tempsword.png", "uv": [10, 14, 10.5, 14.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#tempsword.png", "uv": [14, 10, 14.5, 10.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#tempsword.png", "uv": [11, 14, 11.5, 14.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#tempsword.png", "uv": [12, 14, 12.5, 14.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#tempsword.png", "uv": [13.5, 14.5, 13, 14], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#tempsword.png", "uv": [14.5, 13, 14, 13.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "symboledge2",
+											"from": [2, 0, 0.45],
+											"to": [2.5, 0.6, 0.95],
+											"rotationOrigin": [2, 0, 0.45],
+											"uv": [1.5, 8],
+											"faces": {
+												"north": {"texture": "#tempsword.png", "uv": [14, 14, 14.5, 14.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#tempsword.png", "uv": [0, 15, 0.5, 15.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#tempsword.png", "uv": [15, 0, 15.5, 0.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#tempsword.png", "uv": [1, 15, 1.5, 15.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#tempsword.png", "uv": [2.5, 15.5, 2, 15], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#tempsword.png", "uv": [3.5, 15, 3, 15.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "symboledge3",
+											"from": [2, 0, 1.21],
+											"to": [2.5, 0.6, 1.71],
+											"rotationOrigin": [2, 0, 1.15],
+											"uv": [3.5, 8],
+											"faces": {
+												"north": {"texture": "#tempsword.png", "uv": [15, 3, 15.5, 3.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#tempsword.png", "uv": [4, 15, 4.5, 15.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#tempsword.png", "uv": [15, 4, 15.5, 4.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#tempsword.png", "uv": [5, 15, 5.5, 15.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#tempsword.png", "uv": [15.5, 5.5, 15, 5], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#tempsword.png", "uv": [6.5, 15, 6, 15.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "symbolbase_geo",
+											"from": [0, 0, -0.05],
+											"to": [1.5, 0.6, 1.45],
+											"rotationOrigin": [0, 0, -0.05],
+											"uv": [3.5, 2],
+											"faces": {
+												"north": {"texture": "#tempsword.png", "uv": [6, 13, 7.5, 13.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#tempsword.png", "uv": [8, 13, 9.5, 13.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#tempsword.png", "uv": [10, 13, 11.5, 13.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#tempsword.png", "uv": [12, 13, 13.5, 13.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#tempsword.png", "uv": [12.5, 1.5, 11, 0], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#tempsword.png", "uv": [12.5, 2, 11, 3.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										}
+									]
+								},
+								{
+									"name": "blademid1",
+									"from": [1, 0.8, 0.2],
+									"to": [1, 0.8, 0.2],
+									"rotationOrigin": [1, 0.8, 0.2],
+									"children": [
+										{
+											"name": "blademid1_geo",
+											"from": [2.75, 0, 0],
+											"to": [8.45, 0.4, 1.6],
+											"rotationOrigin": [2.75, 0, 0],
+											"faces": {
+												"north": {"texture": "#tempsword.png", "uv": [10, 9, 15.5, 9.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#tempsword.png", "uv": [0, 14, 1.5, 14.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#tempsword.png", "uv": [0, 11, 5.5, 11.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#tempsword.png", "uv": [14, 1, 15.5, 1.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#tempsword.png", "uv": [5.5, 5.5, 0, 4], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#tempsword.png", "uv": [5.5, 6, 0, 7.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										}
+									]
+								},
+								{
+									"name": "hilt_geo",
+									"from": [0, 0, 0],
+									"to": [1, 2, 2],
+									"rotationOrigin": [0, 0, 0],
+									"uv": [8, 1],
+									"faces": {
+										"north": {"texture": "#tempsword.png", "uv": [8, 11, 9, 13], "autoUv": false, "snapUv": false},
+										"east": {"texture": "#tempsword.png", "uv": [6, 8, 8, 10], "autoUv": false, "snapUv": false},
+										"south": {"texture": "#tempsword.png", "uv": [9, 11, 10, 13], "autoUv": false, "snapUv": false},
+										"west": {"texture": "#tempsword.png", "uv": [8, 8, 10, 10], "autoUv": false, "snapUv": false},
+										"up": {"texture": "#tempsword.png", "uv": [11, 13, 10, 11], "autoUv": false, "snapUv": false},
+										"down": {"texture": "#tempsword.png", "uv": [12, 11, 11, 13], "rotation": 180, "autoUv": false, "snapUv": false}
+									}
+								}
+							]
+						},
+						{
+							"name": "pommel",
+							"from": [0.5, 7.3, -0.7],
+							"to": [1.5, 9.3, 1.3],
+							"rotationOrigin": [0.5, 7.3, -0.7],
+							"uv": [4.5, 3.5],
+							"faces": {
+								"north": {"texture": "#tempsword.png", "uv": [0, 12, 1, 14], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#tempsword.png", "uv": [9, 4, 11, 6], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#tempsword.png", "uv": [1, 12, 2, 14], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#tempsword.png", "uv": [9, 6, 11, 8], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#tempsword.png", "uv": [3, 14, 2, 12], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#tempsword.png", "uv": [4, 12, 3, 14], "rotation": 180, "autoUv": false, "snapUv": false}
+							}
+						},
+						{
+							"name": "handle_geo",
+							"from": [1.5, 7.5, -0.5],
+							"to": [4.5, 9, 1.1],
+							"rotationOrigin": [1.5, 7.5, -0.5],
+							"uv": [0, 5],
+							"faces": {
+								"north": {"texture": "#tempsword.png", "uv": [6, 4, 9, 5.5], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#tempsword.png", "uv": [11, 4, 12.5, 5.5], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#tempsword.png", "uv": [6, 6, 9, 7.5], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#tempsword.png", "uv": [6, 11, 7.5, 12.5], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#tempsword.png", "uv": [3, 9.5, 0, 8], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#tempsword.png", "uv": [6, 8, 3, 9.5], "rotation": 180, "autoUv": false, "snapUv": false}
+							}
+						}
+					]
+				},
+				{
+					"name": "blade1",
+					"from": [-3, 0.9, 0.5],
+					"to": [-3, 0.9, 0.5],
+					"rotationOrigin": [-3, 0.9, 0.5],
+					"children": [
+						{
+							"name": "blade2",
+							"from": [5, 0, 0],
+							"to": [5, 0, 0],
+							"rotationOrigin": [5, 0, 0],
+							"children": [
+								{
+									"name": "blade3",
+									"from": [7.84375, 0, -1],
+									"to": [11.84375, 0.2, 0],
+									"rotationOrigin": [7.84375, 0, -1],
+									"uv": [7.5, 9.5],
+									"faces": {
+										"north": {"texture": "#tempsword.png", "uv": [12, 11, 16, 11.5], "autoUv": false, "snapUv": false},
+										"east": {"texture": "#tempsword.png", "uv": [14, 3, 15, 3.5], "autoUv": false, "snapUv": false},
+										"south": {"texture": "#tempsword.png", "uv": [12, 12, 16, 12.5], "autoUv": false, "snapUv": false},
+										"west": {"texture": "#tempsword.png", "uv": [4, 14, 5, 14.5], "autoUv": false, "snapUv": false},
+										"up": {"texture": "#tempsword.png", "uv": [4, 11, 0, 10], "autoUv": false, "snapUv": false},
+										"down": {"texture": "#tempsword.png", "uv": [8, 10, 4, 11], "rotation": 180, "autoUv": false, "snapUv": false}
+									}
+								},
+								{
+									"name": "bladetip",
+									"from": [12, 0, -0.8],
+									"to": [13, 0.2, -0.2],
+									"rotationOrigin": [12, 0, -0.8],
+									"uv": [5, 9.5],
+									"faces": {
+										"north": {"texture": "#tempsword.png", "uv": [14, 4, 15, 4.5], "autoUv": false, "snapUv": false},
+										"east": {"texture": "#tempsword.png", "uv": [7, 15, 7.5, 15.5], "autoUv": false, "snapUv": false},
+										"south": {"texture": "#tempsword.png", "uv": [5, 14, 6, 14.5], "autoUv": false, "snapUv": false},
+										"west": {"texture": "#tempsword.png", "uv": [8, 15, 8.5, 15.5], "autoUv": false, "snapUv": false},
+										"up": {"texture": "#tempsword.png", "uv": [7, 14.5, 6, 14], "autoUv": false, "snapUv": false},
+										"down": {"texture": "#tempsword.png", "uv": [8, 14, 7, 14.5], "rotation": 180, "autoUv": false, "snapUv": false}
+									}
+								},
+								{
+									"name": "blade2_geo",
+									"from": [3.0625, 0, -1.3],
+									"to": [7.5625, 0.2, 0.3],
+									"rotationOrigin": [3.0625, 0, -1.3],
+									"uv": [3, 6.5],
+									"faces": {
+										"north": {"texture": "#tempsword.png", "uv": [11, 6, 15.5, 6.5], "autoUv": false, "snapUv": false},
+										"east": {"texture": "#tempsword.png", "uv": [2, 14, 3.5, 14.5], "autoUv": false, "snapUv": false},
+										"south": {"texture": "#tempsword.png", "uv": [11, 7, 15.5, 7.5], "autoUv": false, "snapUv": false},
+										"west": {"texture": "#tempsword.png", "uv": [14, 2, 15.5, 2.5], "autoUv": false, "snapUv": false},
+										"up": {"texture": "#tempsword.png", "uv": [10.5, 1.5, 6, 0], "autoUv": false, "snapUv": false},
+										"down": {"texture": "#tempsword.png", "uv": [10.5, 2, 6, 3.5], "rotation": 180, "autoUv": false, "snapUv": false}
+									}
+								}
+							]
+						},
+						{
+							"name": "blade1_geo",
+							"from": [1.75, 0, -1.5],
+							"to": [7.75, 0.2, 0.5],
+							"rotationOrigin": [1.75, 0, -1.5],
+							"uv": [0, 6],
+							"faces": {
+								"north": {"texture": "#tempsword.png", "uv": [8, 10, 14, 10.5], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#tempsword.png", "uv": [4, 13, 6, 13.5], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#tempsword.png", "uv": [10, 8, 16, 8.5], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#tempsword.png", "uv": [13, 5, 15, 5.5], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#tempsword.png", "uv": [6, 2, 0, 0], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#tempsword.png", "uv": [6, 2, 0, 4], "rotation": 180, "autoUv": false, "snapUv": false}
+							}
+						}
+					]
+				}
+			]
+		}
+	],
+	"animations": []
+}

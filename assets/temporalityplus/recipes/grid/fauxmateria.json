@@ -1,8 +1,8 @@
 [
 	{
-		ingredientPattern: "_H_,HHH,_H_",
+		ingredientPattern: "_H_,H_H,_H_",
 		ingredients: {
-			"H": { type: "item", code: "fauxmateria", quantity: 2}
+			"H": { type: "item", code: "temporalshard", quantity: 1}
 		},
 		width: 3,
 		height: 3,

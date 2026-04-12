@@ -1,6 +1,26 @@
 {
-    "temporalityplus:item-creature-temporalwraith": "Wraith",
+    "temporalityplus:item-creature-temporalwraith": "Temporal Wraith",
     "temporalityplus:item-fauxmateria": "Faux Materia",
     "temporalityplus:block-riftbloom": "Riftbloom",
-    "temporalityplus:block-riftbloom2": "Riftbloom (Blossoming)"
+    "temporalityplus:block-riftbloom2": "Riftbloom (Blossoming)",
+    "temporalityplus:item-creature-unchained": "Mobilized Eidolon",
+    "temporalityplus:item-dead-creature-unchained": "Immobilized (and dead) Eidolon",
+    "temporalityplus:item-unstablegear": "EVIL gear..",
+    "game:characterclass-otherworlder": "Otherworlder",
+    "game:charattribute-maxhealthExtraPoints-10": "+10 Max health",
+    "game:trait-misaligned": "<font color=\"#ff8484\">• Misaligned </font>",
+    "game:traitdesc-misaligned": "Everywhere is temporally unstable for you",
+    "game:trait-fromthere": "<font color=\"#84ff84\">• Not from around here </font>",
+    "game:traitdesc-fromthere": "You will not be damaged from having low stability and any debuffs from being unstable are halved",
+    "game:trait-hunted": "<font color=\"#ff8484\">• Survivor </font>",
+    "game:traitdesc-hunted": "They hunt you relentlessly",
+    "game:trait-rusted": "<font color=\"#84ff84\">• Resiliant </font>",
+    "game:trait-knowledge": "<font color=\"#84ff84\">• Thunderlord Scholar </font>",
+    "game:traitname-knowledge": "Thunderlord Scholar",
+    "game:traitdesc-knowledge": "Able to use temporal shards to craft <a href=\"handbooksearch://woven or threaded or thunderclap\">special tools</a> and riftwards restore twice as much stability",
+    "game:characterdesc-otherworlder": "<font color=\"#99c9f9\"><i>The earth shook as it tore the skies in two. We watched in horror as their grand inventions brought about our end.</i></font><br><br>An Otherworlders body is more aclimated to the Rustworld than our own and acts a beacon for certain creatures. Their path is one of great difficulty.",
+    "temporalityplus:item-temporalshard": "Temporal Shard",
+    "temporalityplus:item-temppickaxe": "Threaded Pickaxe",
+    "temporalityplus:item-temporalsword": "Woven Blade",
+    "temporalityplus:item-thunderclaprod": "Thunderclap Rod"
 }

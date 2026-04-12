@@ -1,6 +1,6 @@
 [
 	{
-		"op": "add",
+		"op": "addmerge",
 		"path": "/server/behaviors/-",
 		"value" :{"code":"temporalRust"},
 		"file":"game:entities/lore/shiver.json",
@@ -17,7 +17,7 @@
             "*-deep": 0.02,
             "*-tainted": 0.05,
             "*-corrupt": 0.10,
-            "*-nightmare": 0.25
+            "*-nightmare": 0.15
         },
         "file":"game:entities/lore/shiver.json"
     },
@@ -25,7 +25,7 @@
     
   {
     "enabled": true,
-    "op": "add",
+    "op": "addmerge",
     "path": "/canClimbAnywhere",
     "value": true,
     "file": "game:entities/lore/shiver.json",
@@ -33,7 +33,7 @@
   },
   {
     "enabled": true,
-    "op": "add",
+    "op": "addmerge",
     "path": "/climbTouchDistance",
     "value": 0.01,
     "file": "game:entities/lore/shiver.json",
@@ -41,7 +41,7 @@
   },
   {
     "enabled": true,
-    "op": "add",
+    "op": "addmerge",
     "path": "/fallDamageMultiplier",
     "value": 0.0,
     "file": "game:entities/lore/shiver.json",
@@ -49,7 +49,7 @@
   },
   {
     "enabled": true,
-    "op": "add",
+    "op": "addmerge",
     "path": "/rotateModelOnClimb",
     "value": true,
     "file": "game:entities/lore/shiver.json",

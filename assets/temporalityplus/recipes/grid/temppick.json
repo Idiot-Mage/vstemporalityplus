@@ -1,0 +1,23 @@
+[
+	{
+		"ingredientPattern":"CCC, A , A ",
+		"width":3,
+		"height":3,
+		"ingredients":{
+			"A": {
+				"type":"item",
+				"code": "game:rod-copper"
+			},
+			"C": {
+				"type":"item",
+				"code":"temporalshard"
+			}
+		},
+		"output":{
+			"type":"item",
+			"code":"temppickaxe",
+			"quantity": 1
+		},
+		"requiresTrait":"knowledge"
+	}
+]

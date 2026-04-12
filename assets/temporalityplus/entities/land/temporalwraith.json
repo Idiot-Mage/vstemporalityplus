@@ -22,12 +22,15 @@
 	"server": {
 		"behaviors":[
 			{
+				"code": "health",
+				"currenthealth": 40,
+				"maxhealth": 40
+			},
+			{
 				"code": "temporalWraith"
 			},
 			{
-				"code": "health",
-				"currenthealth": 60,
-				"maxhealth": 60
+				"code": "temporalRust"
 			},
 			{
 				"code": "deaddecay",
@@ -35,8 +38,8 @@
 			},
 			{
 				"code": "despawn",
-				"minPlayerDistance": 60,
-				"minSeconds": 5
+				"minPlayerDistance": 40,
+				"minSeconds": 1
 			},
 			{
 				"code": "taskai",
@@ -45,7 +48,7 @@
 						"code": "meleeattack",
 						"knockbackStrength": 2,
 						"damageTier": 3,
-						"damage": 5,
+						"damage": 4,
 						"entityCodes": ["player"],
 						"priority": 3,
 						"maxcooldown": 0,

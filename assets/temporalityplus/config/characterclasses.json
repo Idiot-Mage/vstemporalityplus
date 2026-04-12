@@ -1,0 +1,43 @@
+[
+    {
+        "enabled": true,
+        "code": "otherworlder",
+        "traits": [
+            "misaligned",
+            "hunted",
+            "fromthere",
+            "knowledge",
+            "rusted"
+        ],
+      "gear": [
+        {
+          "type": "item",
+          "code": "game:clothes-shoulder-rotwalker"
+        },
+        {
+          "type": "item",
+          "code": "game:clothes-upperbody-commoner-shirt"
+        },
+        {
+          "type": "item",
+          "code": "game:clothes-lowerbody-marketeer"
+        },
+        {
+          "type": "item",
+          "code": "game:clothes-foot-soldier-boots"
+        },
+        {
+          "type": "item",
+          "code": "game:clothes-hand-survivor"
+        },
+        {
+          "type": "item",
+          "code": "game:clothes-waist-peasant-strap"
+        },
+        {
+          "type": "item",
+          "code": "game:clothes-neck-gear-amulet-temporal"
+        }
+      ]
+    }
+]

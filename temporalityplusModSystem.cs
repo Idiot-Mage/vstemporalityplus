@@ -28,7 +28,7 @@ public class temporalityplusModSystem : ModSystem{
 		}
 	}
 	
-	public static int correct = 10;
+	public static int correct = 12;
 	int actualConfigVersion = correct;
 	public class tpConfig{
         public int configVersion = correct;
@@ -39,7 +39,8 @@ public class temporalityplusModSystem : ModSystem{
         public bool riftExtraSpawns = true;
         public bool riftWeatherEffectsCaves = true;
         public bool lowStabilityExtraEffects = true;
-        public bool harderStabilityLoss = false;
+        public float stabilityLossRateMultiplier = 1;
+        public bool riftsSpawnDuringTempStorms = true;
     }
     
     public static tpConfig config;
@@ -68,6 +69,13 @@ public class temporalityplusModSystem : ModSystem{
         api.RegisterBlockEntityClass("riftbloom",typeof(RiftbloomBE));
         api.RegisterBlockEntityClass("riftbloom2",typeof(Riftbloom2BE));
         api.RegisterItemClass("fauxmateria",typeof(FauxmateriaItem));
+        api.RegisterEntity("EntityMobilizedEidolon",typeof(EntityMobilizedEidolon));
+        api.RegisterItemClass("unstablegear",typeof(UnstableGearItem));
+        api.RegisterItemClass("temporalshard",typeof(TemporalShardItem));
+        api.RegisterItemClass("temppickaxe",typeof(ItemTemppickaxe));
+        api.RegisterItemClass("tempsword",typeof(ItemTempsword));
+        api.RegisterItemClass("thunderclaprod",typeof(ItemThunderclap));
+        api.RegisterEntityBehaviorClass("preferPlayerDamage",typeof(PreferPlayerDamageBehavior));
     }
 
     public static ICoreServerAPI tsapi;
@@ -79,14 +87,14 @@ public class temporalityplusModSystem : ModSystem{
         api.Event.SaveGameLoaded += OnSaveGameLoading;
         api.Event.GameWorldSave += OnSaveGameSaving;
         
-        //this is leftover from my other mod, it works and i dont feel like fixing it
+        /*fixed it :)
         api.Event.OnEntitySpawn += (entity) =>{
             string code = entity.Code?.Path ?? "";
 
             if(code.Contains("temporalwraith")){
                 entity.AddBehavior(new temporalRust(entity));
             }
-        };
+        };*/
     }
 
     public override void StartClientSide(ICoreClientAPI api){
@@ -171,8 +179,17 @@ public class temporalityplusModSystem : ModSystem{
                     targblock="devgrowth-thorns";
                     outp="leavesbranchy-grown-oak";
                 }
-                if(block.Code.Path.StartsWith("flower-") || block.Code.Path.StartsWith("crop-")){
-                    if(RandomNumberGenerator.GetInt32(3)==1 && config.riftExtraSpawns){
+                if(block.Code.Path.StartsWith("flower-")){
+                    if(RandomNumberGenerator.GetInt32(20)==1 && config.riftExtraSpawns){
+                        targblock="riftbloom";
+                        outp="none";
+                    }else{
+                        targblock="devgrowth-shard";
+                        outp="none";
+                    }
+                }
+                if(block.Code.Path.StartsWith("crop-")){
+                    if(RandomNumberGenerator.GetInt32(2)==1 && config.riftExtraSpawns){
                         targblock="riftbloom";
                         outp="none";
                     }else{
@@ -221,86 +238,6 @@ public class temporalityplusModSystem : ModSystem{
     }
 }
 
-public class temporalWraith : EntityBehavior{
-    public override string PropertyName() => "temporalWraith";
-
-    EntityPlayer target;
-    int updateTime = 0;
-    public temporalWraith(Entity entity) : base(entity){
-
-    }
-
-    public override void OnGameTick(float dt){
-        base.OnGameTick(dt);
-        if(target!=null){
-            updateTime++;
-            if(updateTime>120){
-                target=null;
-                updateTime=0;
-                return;
-            }
-            double dist = entity.ServerPos.DistanceTo(target.ServerPos.XYZ);
-            double speed = Math.Clamp(dist/35,0.025,1);
-            Vec3d dir = (target.ServerPos.XYZ-entity.ServerPos.XYZ).Normalize();
-            
-            entity.ServerPos.Yaw = (float)Math.Atan2(dir.X,dir.Z);
-            entity.Pos.Yaw = (float)Math.Atan2(dir.X,dir.Z);
-            
-            dir*=speed;
-            if(dist>0.5){
-                entity.ServerPos.Add(dir.X,dir.Y,dir.Z);
-                entity.Pos.SetPos(entity.ServerPos.X,entity.ServerPos.Y,entity.ServerPos.Z);
-            }
-        }else{
-            target = entity.World.NearestPlayer(entity.ServerPos.X,entity.ServerPos.Y,entity.ServerPos.Z).Entity;
-            updateTime = 0;
-        }
-        
-        var stormData = temporalityplusModSystem.tsapi.ModLoader.GetModSystem<SystemTemporalStability>().StormData;
-        if(stormData!=null && !stormData.nowStormActive){
-            entity.Die();
-        }
-    }
-}
-
-
-public class temporalRust : EntityBehavior{
-    public override string PropertyName() => "temporalRust";
-
-    public temporalRust(Entity entity) : base(entity){
-        EntityBehaviorHealth health = entity.GetBehavior<EntityBehaviorHealth>();
-        if(health!=null){
-            health.onDamaged+=reduceDamage;
-        }
-    }
-
-    private float reduceDamage(float damage,DamageSource source){
-        if(!temporalityplusModSystem.config.rustCreaturesTakeHalfDamage){return damage;}
-        
-        Entity causeEntity = source.GetCauseEntity();
-        if(causeEntity == null || source.Type==EnumDamageType.Heal){
-            return damage;
-        }
-        
-        if(causeEntity is EntityPlayer plyr){
-            ItemSlot slot = plyr.RightHandItemSlot;
-            ItemStack stack = slot?.Itemstack;
-            if(stack!=null){
-                AssetLocation asset = stack.Collectible.Code;
-                if(!asset.Path.Contains("falx") && !asset.Path.Contains("bow")){
-                    damage*=0.5f;
-                }
-                if(asset.Path.Contains("bow")){
-                    damage*=0.7f;
-                }
-            }
-        }else{
-            damage*=0.5f;
-        }
-        return damage;
-    }
-}
-
 [HarmonyPatch]
 [HarmonyPatch(typeof(ModSystemRifts))]
 public class ModSystemRiftsPatch{
@@ -308,6 +245,11 @@ public class ModSystemRiftsPatch{
     [HarmonyPrefix]
     [HarmonyPatch("canSpawnRiftAt")]
     public static bool Prefix_canSpawnRiftAt(BlockPos pos){
+        var sd = temporalityplusModSystem.tsapi.ModLoader.GetModSystem<SystemTemporalStability>().StormData;
+        if(!temporalityplusModSystem.config.riftsSpawnDuringTempStorms && sd.nowStormActive){
+            return false;
+        }
+        
         float stability = temporalityplusModSystem.tsapi.ModLoader.GetModSystem<SystemTemporalStability>().GetTemporalStability(pos);
         if(stability<0.9f){
             return true;
@@ -361,12 +303,12 @@ public class ModSystemRiftsPatch{
                 }
                 
                 Entity entity = api.World.ClassRegistry.CreateEntity(type);
-                api.World.SpawnEntity(entity);
                 
                 entity.ServerPos.SetPosWithDimension(rift.Position);
                 entity.Pos.SetFrom(entity.ServerPos);
                 entity.PositionBeforeFalling.Set(entity.ServerPos.X,entity.ServerPos.Y,entity.ServerPos.Z);
                 entity.Attributes.SetString("origin","worldgen");
+                api.World.SpawnEntity(entity);
                 
                 a--;
             }
@@ -414,10 +356,24 @@ public class Patch_RiftWard_ServerTick{
                 var temp = plr.Entity.GetBehavior<EntityBehaviorTemporalStabilityAffected>();
                 if(temp != null){
                     if(plr.Entity.ServerPos.DistanceTo(pos)<=r){
-                        temp.OwnStability += 0.0075;
+                        double a = 1;
+                        if(plr.Entity.WatchedAttributes.GetString("characterClass")=="otherworlder"){
+                            a = 2;
+                        }
+                        temp.OwnStability += 0.0075*a;
                     }
                 }
             }
+        }
+    }
+}
+
+[HarmonyPatch(typeof(EntityBehaviorTemporalStabilityAffected), "OnGameTick")]
+public class TempStabEffectTickPatch{
+    public static void Prefix(EntityBehaviorTemporalStabilityAffected __instance){
+        if(__instance.entity.WatchedAttributes.GetString("characterClass")=="otherworlder"){
+            var accum = AccessTools.Field(typeof(EntityBehaviorTemporalStabilityAffected), "threeSecAccum");
+            accum.SetValue(__instance,0);
         }
     }
 }

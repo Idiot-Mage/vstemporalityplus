@@ -1,0 +1,123 @@
+{
+	"editor": {
+		"allAngles": false,
+		"singleTexture": false
+	},
+	"textureWidth": 32,
+	"textureHeight": 32,
+	"textureSizes": {
+		"temppick.png": [32, 32]
+	},
+	"textures": {
+		"temppick.png": "item/temppick"
+	},
+	"elements": [
+		{
+			"name": "origin",
+			"from": [8.375, 1.46875, 8.5],
+			"to": [8.375, 1.46875, 8.5],
+			"rotationOrigin": [8.375, 1.46875, 8.5],
+			"rotationX": -180,
+			"children": [
+				{
+					"name": "handle",
+					"from": [-6, 0, -0.8],
+					"to": [9.5, 1.5, 0.7],
+					"rotationOrigin": [-7.5, -7.5, -0.3],
+					"faces": {
+						"north": {"texture": "#temppick.png", "uv": [0, 0, 15.5, 1.5], "autoUv": false, "snapUv": false},
+						"east": {"texture": "#temppick.png", "uv": [13, 9, 14.5, 10.5], "autoUv": false, "snapUv": false},
+						"south": {"texture": "#temppick.png", "uv": [0, 2, 15.5, 3.5], "autoUv": false, "snapUv": false},
+						"west": {"texture": "#temppick.png", "uv": [11, 13, 12.5, 14.5], "autoUv": false, "snapUv": false},
+						"up": {"texture": "#temppick.png", "uv": [15.5, 5.5, 0, 4], "autoUv": false, "snapUv": false},
+						"down": {"texture": "#temppick.png", "uv": [15.5, 6, 0, 7.5], "rotation": 180, "autoUv": false, "snapUv": false}
+					}
+				},
+				{
+					"name": "segment 1",
+					"from": [7.9, 0.2, -1.1],
+					"to": [7.9, 0.2, -1.1],
+					"rotationOrigin": [7.9, 0.2, -1.1],
+					"children": [
+						{
+							"name": "segment 2",
+							"from": [-1.15625, 0.3, -6.49375],
+							"to": [-0.15625, 0.8, -3.9625],
+							"rotationOrigin": [-0.65625, 0.8, -3.9625],
+							"faces": {
+								"north": {"texture": "#temppick.png", "uv": [9, 14, 10, 14.5], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#temppick.png", "uv": [7, 12, 13.5, 12.5], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#temppick.png", "uv": [10, 14, 11, 14.5], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#temppick.png", "uv": [4, 13, 10.5, 13.5], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#temppick.png", "uv": [1, 14.5, 0, 8], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#temppick.png", "uv": [2, 8, 1, 14.5], "rotation": 180, "autoUv": false, "snapUv": false}
+							},
+							"rotationX": -1,
+							"rotationY": 10
+						},
+						{
+							"name": "segment 3",
+							"from": [-1.75, 0.3, -9.9625],
+							"to": [-1.28125, 0.8, -7.74375],
+							"rotationOrigin": [-1.625, 0.8, -7.74375],
+							"faces": {
+								"north": {"texture": "#temppick.png", "uv": [9, 14, 10, 14.5], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#temppick.png", "uv": [7, 12, 13.5, 12.5], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#temppick.png", "uv": [10, 14, 11, 14.5], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#temppick.png", "uv": [4, 13, 10.5, 13.5], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#temppick.png", "uv": [1, 14.5, 0, 8], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#temppick.png", "uv": [2, 8, 1, 14.5], "rotation": 180, "autoUv": false, "snapUv": false}
+							},
+							"rotationX": -1,
+							"rotationY": 25,
+							"rotationZ": 0
+						},
+						{
+							"name": "segment 1_geo",
+							"from": [-1, 0, -3],
+							"to": [0, 1, 2.25],
+							"rotationOrigin": [-1, 0, -3],
+							"faces": {
+								"north": {"texture": "#temppick.png", "uv": [8, 14, 9, 15], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#temppick.png", "uv": [2, 8, 7.5, 9], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#temppick.png", "uv": [14, 8, 15, 9], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#temppick.png", "uv": [8, 8, 13.5, 9], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#temppick.png", "uv": [3, 14.5, 2, 9], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#temppick.png", "uv": [4, 9, 3, 14.5], "rotation": 180, "autoUv": false, "snapUv": false}
+							}
+						}
+					]
+				},
+				{
+					"name": "segment 4",
+					"from": [7.9, 0.2, -1.8],
+					"to": [8.4, 1.2, 1.7],
+					"rotationOrigin": [8.9, 0.2, 1.2],
+					"faces": {
+						"north": {"texture": "#temppick.png", "uv": [14, 12, 14.5, 13], "autoUv": false, "snapUv": false},
+						"east": {"texture": "#temppick.png", "uv": [7, 11, 10.5, 12], "autoUv": false, "snapUv": false},
+						"south": {"texture": "#temppick.png", "uv": [0, 15, 0.5, 16], "autoUv": false, "snapUv": false},
+						"west": {"texture": "#temppick.png", "uv": [11, 11, 14.5, 12], "autoUv": false, "snapUv": false},
+						"up": {"texture": "#temppick.png", "uv": [6.5, 17.5, 6, 14], "autoUv": false, "snapUv": false},
+						"down": {"texture": "#temppick.png", "uv": [7.5, 14, 7, 17.5], "rotation": 180, "autoUv": false, "snapUv": false}
+					}
+				},
+				{
+					"name": "handle16",
+					"from": [-9, 0, -0.8],
+					"to": [-6, 1.5, 0.7],
+					"rotationOrigin": [-10.5, -7.5, -0.3],
+					"faces": {
+						"north": {"texture": "#temppick.png", "uv": [4, 9, 7, 10.5], "autoUv": false, "snapUv": false},
+						"east": {"texture": "#temppick.png", "uv": [13, 13, 14.5, 14.5], "autoUv": false, "snapUv": false},
+						"south": {"texture": "#temppick.png", "uv": [7, 9, 10, 10.5], "autoUv": false, "snapUv": false},
+						"west": {"texture": "#temppick.png", "uv": [4, 14, 5.5, 15.5], "autoUv": false, "snapUv": false},
+						"up": {"texture": "#temppick.png", "uv": [13, 10.5, 10, 9], "autoUv": false, "snapUv": false},
+						"down": {"texture": "#temppick.png", "uv": [7, 11, 4, 12.5], "rotation": 180, "autoUv": false, "snapUv": false}
+					}
+				}
+			]
+		}
+	],
+	"animations": []
+}

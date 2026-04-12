@@ -1,0 +1,249 @@
+{
+	"code": "unchained",
+	"class": "EntityMobilizedEidolon",
+	"tags": ["mechanical","boss"],
+	"weight": 5000,
+	"hitboxSize": { "x": 1.5, "y": 3.5 },
+	"deadHitboxSize": { "x": 1.7, "y": 1.5 },
+	"eyeHeight": 3.8,
+	"KnockbackResistance": 1,
+	"drops": [
+			{
+				"type": "item",
+				"code": "game:gear-rusty",
+				"quantity": {
+					"avg": 150,
+					"var": 40
+				}
+			},
+			{
+				"type": "item",
+				"code": "game:gear-temporal",
+				"quantity": {
+					"avg": 5,
+					"var": 2
+				}
+			},
+			{
+				"type": "item",
+				"code": "game:ingot-steel",
+				"quantity": {
+					"avg": 4,
+					"var": 2
+				}
+			},
+	],
+	"client": {
+		"renderer": "Shape",
+		"pitchStep": true,
+		"shape": { "base": "temporalityplus:entity/humanoid/unchained" },
+		"textures": {
+			"reedrope": {"base":"game:block/cloth/reedrope"},
+		    "fire-red": {"base":"game:block/fire-red"},
+		    "poor": {"base":"game:block/leather/poor"},
+		    "lattice": {"base":"game:block/machine/lattice"},
+		    "rustyglow": {"base":"game:block/machine/statictranslocator/rustyglow"},
+		    "chain-rust": {"base":"game:block/metal/tarnished/chain-rust"},
+		    "rusty-iron": {"base":"game:block/metal/tarnished/rusty-iron"},
+		    "steel": {"base":"game:block/metal/tarnished/steel"},
+		    "charred": {"base":"game:block/wood/charred"}
+		},
+		"behaviors": [
+			{ "code": "repulseagents", "movable": false }, 
+			{ "code": "controlledphysics", "stepHeight": 1.1251 }, 
+			{ "code": "interpolateposition" },
+			{ "code": "boss", "bossHpBarRange": 45, "musicTrack": "temporalityplus:sounds/gravity" }
+		],
+		"animations": [
+			{ 
+				"code": "idle",
+				"animation": "stand-idle",
+				"blendMode": "Average", 
+				"triggeredBy": { "defaultAnim": true }
+			},
+			{
+				"code": "die",
+				"animation": "stand-die", 
+				"animationSpeed": 1,
+				"weight": 100,
+				"blendMode": "Average",
+				"triggeredBy": { "onControls": ["dead"] }
+			},
+			{
+				"code": "hurt",
+				"animation": "stand-hurteye", 
+				"animationSpeed": 2,
+				"weight": 10,
+				"blendMode": "Average" 
+			},
+			{ 
+				"code": "standwalk", 
+				"animation": "stand-walk",
+				"blendMode": "Average"
+			},
+			{ 
+				"code": "standrun", 
+				"animation": "stand-run",
+				"blendMode": "Average"
+			}
+		]
+	},
+	"server": {
+		"behaviors": [
+			{ "code": "repulseagents", "movable": false }, 
+			{ "code": "controlledphysics", "stepHeight": 3 },
+			{ "code": "health", "currenthealth": 750, "maxhealth": 750 },
+			{ "code": "preferPlayerDamage"},
+			{
+				"code": "emotionstates",
+				"states": [ { "code": "aggressiveondamage", "duration": 200, "chance": 1, "slot": 0, "priority": 0.5, "accumType": "noaccum" }]
+			},
+			{
+				"code": "taskai",
+				"aitasks": [
+					{
+						"code": "meleeattack",
+						"entityCodes": ["player","drifter-*","shiver-*","bowtorn-*"],
+						"priority": 1.9,
+						"damage": 20,
+						"damageTier": 3,
+						"damageType": "SlashingAttack",
+						"knockbackStrength": 10,
+						"mincooldown": 1000, 
+						"maxcooldown": 15000, 
+						"damagePlayerAtMs": 530,
+						"attackDurationMs": 400,
+						"attackAngleRangeDeg": 60,
+						"animation": "stand-kick",
+						"animationSpeed": 1,
+						"sound": "game:creature/drifter-hit",
+						"soundStartMs": 400,
+						"minDist": 3,
+						"minVerDist": 3
+					},
+					{
+						"code": "mobilizedmelee2",
+						"entityCodes": ["player","drifter-*","shiver-*","bowtorn-*"],
+						"priority": 1.61,
+						"damage": 25,
+						"damageTier": 4,
+						"damageType": "SlashingAttack",
+						"knockbackStrength": 3,
+						"mincooldown": 250, 
+						"maxcooldown": 1000, 
+						"damagePlayerAtMs": 1250,
+						"attackDurationMs": 1850,
+						"attackAngleRangeDeg": 180,
+						"animation": "stand-slash",
+						"animationSpeed": 1,
+						"sound": "game:creature/drifter-hit",
+						"soundStartMs": 400,
+						"minDist": 4,
+						"minVerDist": 4
+					},
+					{
+						"code": "mobilizedmelee",
+						"entityCodes": ["player","shiver-*","bowtorn-*","drifter-*"],
+						"priority": 2,
+						"damage": 25,
+						"damageTier": 4,
+						"damageType": "SlashingAttack",
+						"knockbackStrength": 3,
+						"mincooldown": 5000, 
+						"maxcooldown": 12000, 
+						"damagePlayerAtMs": 1250,
+						"attackDurationMs": 400,
+						"attackAngleRangeDeg": 100,
+						"animation": "stand-punch",
+						"animationSpeed": 1,
+						"sound": "game:creature/drifter-hit",
+						"soundStartMs": 400,
+						"minDist": 15,
+						"minVerDist": 15,
+						"seekingRange": 30,
+					},
+					{
+						"code": "throwatentity",
+						"entityCodes": ["player","drifter-*","shiver-*","bowtorn-*"],
+						"projectileCode": "game:thrownboulder-granite",
+						"projectileDamage": 20,
+						"damageTier": 4,
+						"priority": 1.4,
+						"priorityForCancel": 9,
+						"mincooldown": 1000, 
+						"maxcooldown": 2000, 
+						"durationMs": 2166,
+						"releaseAtMs": 1400,
+						"seekingRange": 30,
+						"sound": "game:creature/eidolon/throw",
+						"soundStartMs": 200,
+						"soundRange": 32,
+						"animationSpeed": 1.25,
+						"animation": "stand-throw",
+						"immobile": true,
+						"maxTurnAngleDeg": 35,
+						"maxOffAngleThrowDeg": 85
+					},
+					{
+						"code": "mobilizedslam",
+						"entityCodes": ["player","drifter-*","shiver-*","bowtorn-*"],
+						"projectileCode": "game:thrownboulder-granite",
+						"creatureCode": "game:locust-bronze",
+						"projectileDamage": 20,
+						"projectileDamageTier": 4,
+						"priority": 1.7,
+						"priorityForCancel": 9,
+						"mincooldown": 5000, 
+						"maxcooldown": 8000, 
+						"durationMs": 1433,
+						"releaseAtMs": 1333,
+						"seekingRange": 25,
+						"animationSpeed": 1,
+						"animation": "stand-slam",
+						"sound": "game:creature/eidolon/rockfallslam",
+						"soundStartMs": 1200
+					},
+					{
+						"code": "seekentity",
+						"entityCodes": ["player","drifter-*","shiver-*","bowtorn-*"],
+						"priority": 1.6,
+						"mincooldown": 400, 
+						"maxcooldown": 800, 
+						"movespeed": 0.060,
+						"seekingRange": 50,
+						"animationSpeed": 1,
+						"animation": "stand-run"
+					},
+					{
+						"code": "idle", 
+						"priority": 0.1,
+						"priorityForCancel": 0.5,
+						"movespeed": 0.0,
+						"animationSpeed": 1,
+						"animation": "stand-idle2",
+						"mincooldown": 5000, 
+						"maxcooldown": 10000, 
+					},
+					{
+						"code": "idle", 
+						"priority": 0.1,
+						"priorityForCancel": 0.5,
+						"movespeed": 0.0,
+						"animationSpeed": 1,
+						"animation": "stand-idle1",
+						"mincooldown": 5000, 
+						"maxcooldown": 10000, 
+					}
+				]
+			},
+			{ "code": "entitystatetags" }
+		],
+	},
+	
+	"idleSoundRange": 14,
+	"sounds": {
+		"hurt": "game:creature/eidolon/hit",
+		"death": "game:creature/eidolon/death"
+		
+	}
+}

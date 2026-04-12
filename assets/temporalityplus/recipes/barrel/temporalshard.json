@@ -1,0 +1,21 @@
+{
+  "code": "refinemateria",
+  "sealHours": 12,
+  "ingredients": [
+	{
+      "type": "item",
+      "code": "fauxmateria",
+      "quantity": 2
+    },
+	{
+      "type": "item",
+      "code": "game:acid-full-sulfuric",
+      "litres": 5
+    },
+  ],
+  "output": {
+    "type": "item",
+    "code": "temporalshard",
+    "quantity": 1
+  }
+}

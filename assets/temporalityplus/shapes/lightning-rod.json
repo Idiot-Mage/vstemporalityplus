@@ -1,0 +1,447 @@
+{
+	"editor": {
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"device-plate": [16, 16],
+		"copper": [16, 16],
+		"iron": [16, 16],
+		"temporal.png": [16, 16]
+	},
+	"textures": {
+		"device-plate": "game:block/machine/device-plate",
+		"copper": "game:block/metal/plate/copper",
+		"iron": "game:block/metal/plate/iron",
+		"temporal.png": "block/temporal"
+	},
+	"elements": [
+		{
+			"name": "origin",
+			"from": [-12.3125, 0.9375, 5.84375],
+			"to": [-12.3125, 0.9375, 5.84375],
+			"rotationOrigin": [-12.3125, 0.9375, 5.84375],
+			"rotationX": -90,
+			"rotationY": 0,
+			"rotationZ": -90,
+			"children": [
+				{
+					"name": "Base",
+					"from": [0, 0.5, 0],
+					"to": [0, 0.5, 0],
+					"rotationOrigin": [0, 0.5, 0],
+					"children": [
+						{
+							"name": "pole",
+							"from": [0, 1.5, 0],
+							"to": [0, 1.5, 0],
+							"rotationOrigin": [0, 1.5, 0],
+							"children": [
+								{
+									"name": "poleDisc",
+									"from": [-1, -0.5, -1],
+									"to": [1, 0, 1],
+									"rotationOrigin": [0, -0.5, 0],
+									"faces": {
+										"north": {"texture": "#device-plate", "uv": [4, 6.5, 6, 7], "autoUv": false, "snapUv": false},
+										"east": {"texture": "#device-plate", "uv": [2, 6, 4, 6.5], "autoUv": false, "snapUv": false},
+										"south": {"texture": "#device-plate", "uv": [0, 10, 2, 10.5], "autoUv": false, "snapUv": false},
+										"west": {"texture": "#device-plate", "uv": [8.5, 12, 10.5, 12.5], "autoUv": false, "snapUv": false},
+										"up": {"texture": "#device-plate", "uv": [7, 6, 9, 8], "autoUv": false, "snapUv": false},
+										"down": {"texture": "#device-plate", "uv": [4, 11.5, 6, 13.5], "rotation": 180, "autoUv": false, "snapUv": false}
+									}
+								},
+								{
+									"name": "ball",
+									"from": [0, 20, 0],
+									"to": [0, 20, 0],
+									"rotationOrigin": [0, 20, 0],
+									"rotationY": -45,
+									"children": [
+										{
+											"name": "rod1",
+											"from": [0, 4, 0],
+											"to": [0, 4, 0],
+											"rotationOrigin": [0, 4, 0],
+											"children": [
+												{
+													"name": "rodbase1",
+													"from": [-0.5, -1, -0.5],
+													"to": [0.5, 0, 0.5],
+													"rotationOrigin": [0, -1, 0],
+													"faces": {
+														"north": {"texture": "#iron", "uv": [3, 11, 4, 12], "autoUv": false, "snapUv": false},
+														"east": {"texture": "#iron", "uv": [8.5, 13, 9.5, 14], "autoUv": false, "snapUv": false},
+														"south": {"texture": "#iron", "uv": [8, 13.5, 9, 14.5], "autoUv": false, "snapUv": false},
+														"west": {"texture": "#iron", "uv": [3.5, 13.5, 4.5, 14.5], "autoUv": false, "snapUv": false},
+														"up": {"texture": "#iron", "uv": [0.5, 0.5, 1.5, 1.5], "autoUv": false, "snapUv": false},
+														"down": {"texture": "#iron", "uv": [12, 5, 13, 6], "rotation": 180, "autoUv": false, "snapUv": false}
+													}
+												},
+												{
+													"name": "rod1_geo",
+													"from": [-0.3, 0, -0.3],
+													"to": [0.3, 6, 0.3],
+													"rotationOrigin": [-0.3, 0, -0.3],
+													"faces": {
+														"north": {"texture": "#copper", "uv": [7.5, 2.5, 8, 8.5], "autoUv": false, "snapUv": false},
+														"east": {"texture": "#copper", "uv": [11, 8, 11.5, 14], "autoUv": false, "snapUv": false},
+														"south": {"texture": "#copper", "uv": [7, 4.5, 7.5, 10.5], "autoUv": false, "snapUv": false},
+														"west": {"texture": "#copper", "uv": [8, 2, 8.5, 8], "autoUv": false, "snapUv": false},
+														"up": {"texture": "#copper", "uv": [5, 9, 5.5, 9.5], "autoUv": false, "snapUv": false},
+														"down": {"texture": "#copper", "uv": [10.5, 7, 11, 7.5], "rotation": 180, "autoUv": false, "snapUv": false}
+													}
+												}
+											]
+										},
+										{
+											"name": "ball_geo",
+											"from": [-1.5, 0, -1.5],
+											"to": [1.5, 3, 1.5],
+											"rotationOrigin": [-1.5, 0, -1.5],
+											"faces": {
+												"north": {"texture": "#copper", "uv": [5, 6, 8, 9], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#copper", "uv": [12.5, 2.5, 15.5, 5.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#copper", "uv": [10.5, 0, 13.5, 3], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#copper", "uv": [3, 12.5, 6, 15.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#copper", "uv": [4, 1.5, 7, 4.5], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#copper", "uv": [5, 11, 8, 14], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										}
+									]
+								},
+								{
+									"name": "rodAttachment",
+									"from": [0, 16, 0],
+									"to": [0, 16, 0],
+									"rotationOrigin": [0, 16, 0],
+									"children": [
+										{
+											"name": "disc1",
+											"from": [-1, 0.5, -1],
+											"to": [1, 1, 1],
+											"rotationOrigin": [0, 0.5, 0],
+											"faces": {
+												"north": {"texture": "#copper", "uv": [11.5, 3.5, 13.5, 4], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#copper", "uv": [5, 12, 7, 12.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#copper", "uv": [0, 0, 2, 0.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#copper", "uv": [12.5, 7.5, 14.5, 8], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#copper", "uv": [1, 11.5, 3, 13.5], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#copper", "uv": [6.5, 0, 8.5, 2], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "disc2",
+											"from": [-1, 1.5, -1],
+											"to": [1, 2, 1],
+											"rotationOrigin": [0, 1.5, 0],
+											"faces": {
+												"north": {"texture": "#copper", "uv": [12.5, 8, 14.5, 8.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#copper", "uv": [4.5, 8, 6.5, 8.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#copper", "uv": [13.5, 0.5, 15.5, 1], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#copper", "uv": [3, 1.5, 5, 2], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#copper", "uv": [9.5, 6, 11.5, 8], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#copper", "uv": [12, 8.5, 14, 10.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "disc3",
+											"from": [-1, 2.5, -1],
+											"to": [1, 3, 1],
+											"rotationOrigin": [0, 2.5, 0],
+											"faces": {
+												"north": {"texture": "#copper", "uv": [8.5, 5, 10.5, 5.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#copper", "uv": [8, 9, 10, 9.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#copper", "uv": [4.5, 9, 6.5, 9.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#copper", "uv": [13.5, 1.5, 15.5, 2], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#copper", "uv": [0, 4, 2, 6], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#copper", "uv": [4.5, 8, 6.5, 10], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "disc4",
+											"from": [-1, 3.5, -1],
+											"to": [1, 4, 1],
+											"rotationOrigin": [0, 3.5, 0],
+											"faces": {
+												"north": {"texture": "#copper", "uv": [13.5, 2, 15.5, 2.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#copper", "uv": [3, 1, 5, 1.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#copper", "uv": [11, 7.5, 13, 8], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#copper", "uv": [5.5, 9, 7.5, 9.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#copper", "uv": [10.5, 11.5, 12.5, 13.5], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#copper", "uv": [3, 6.5, 5, 8.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "rodAttachment_geo",
+											"from": [-0.7, 0, -0.7],
+											"to": [0.7, 4, 0.7],
+											"rotationOrigin": [-0.7, 0, -0.7],
+											"faces": {
+												"north": {"texture": "#iron", "uv": [4, 9.5, 5, 13.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#iron", "uv": [11.5, 6, 12.5, 10], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#iron", "uv": [1.5, 0.5, 2.5, 4.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#iron", "uv": [6.5, 2.5, 7.5, 6.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#iron", "uv": [5.5, 14, 6.5, 15], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#iron", "uv": [7.5, 4.5, 8.5, 5.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										}
+									]
+								},
+								{
+									"name": "rodbaseN",
+									"from": [0, 21, -1.5],
+									"to": [0, 21, -1.5],
+									"rotationOrigin": [0, 21, -1.5],
+									"rotationX": -45,
+									"children": [
+										{
+											"name": "rodN",
+											"from": [-0.3, 1, -0.3],
+											"to": [0.3, 7, 0.3],
+											"rotationOrigin": [0, 1, 0],
+											"faces": {
+												"north": {"texture": "#copper", "uv": [5, 5.5, 5.5, 11.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#copper", "uv": [4, 9.5, 4.5, 15.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#copper", "uv": [7, 6, 7.5, 12], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#copper", "uv": [4.5, 6, 5, 12], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#copper", "uv": [13, 5, 13.5, 5.5], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#copper", "uv": [13, 9, 13.5, 9.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "rodbaseN_geo",
+											"from": [-0.5, -0.5, -0.5],
+											"to": [0.5, 1, 0.5],
+											"rotationOrigin": [-0.5, -0.5, -0.5],
+											"faces": {
+												"north": {"texture": "#iron", "uv": [2, 8.5, 3, 10], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#iron", "uv": [4, 5.5, 5, 7], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#iron", "uv": [2.5, 11.5, 3.5, 13], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#iron", "uv": [0.5, 13, 1.5, 14.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#iron", "uv": [7, 10, 8, 11], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#iron", "uv": [5.5, 11.5, 6.5, 12.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										}
+									]
+								},
+								{
+									"name": "rodbaseS",
+									"from": [0, 21, 1.5],
+									"to": [0, 21, 1.5],
+									"rotationOrigin": [0, 21, 1.5],
+									"rotationX": 45,
+									"children": [
+										{
+											"name": "rodS",
+											"from": [-0.3, 1, -0.3],
+											"to": [0.3, 7, 0.3],
+											"rotationOrigin": [0, 1, 0],
+											"faces": {
+												"north": {"texture": "#copper", "uv": [14, 8.5, 14.5, 14.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#copper", "uv": [9.5, 8.5, 10, 14.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#copper", "uv": [15, 2, 15.5, 8], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#copper", "uv": [6.5, 4.5, 7, 10.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#copper", "uv": [1, 6, 1.5, 6.5], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#copper", "uv": [3, 0.5, 3.5, 1], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "rodbaseS_geo",
+											"from": [-0.5, -0.5, -0.5],
+											"to": [0.5, 1, 0.5],
+											"rotationOrigin": [-0.5, -0.5, -0.5],
+											"faces": {
+												"north": {"texture": "#iron", "uv": [13.5, 10, 14.5, 11.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#iron", "uv": [6, 11.5, 7, 13], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#iron", "uv": [12, 12, 13, 13.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#iron", "uv": [1, 0, 2, 1.5], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#iron", "uv": [14.5, 3, 15.5, 4], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#iron", "uv": [4, 9.5, 5, 10.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										}
+									]
+								},
+								{
+									"name": "rodbaseW",
+									"from": [-1.5, 21, 0],
+									"to": [-1.5, 21, 0],
+									"rotationOrigin": [-1.5, 21, 0],
+									"rotationZ": 45,
+									"children": [
+										{
+											"name": "rodW",
+											"from": [-0.3, 1, -0.3],
+											"to": [0.3, 7, 0.3],
+											"rotationOrigin": [0, 1, 0],
+											"faces": {
+												"north": {"texture": "#copper", "uv": [2.5, 5, 3, 11], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#copper", "uv": [3, 5, 3.5, 11], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#copper", "uv": [13, 0.5, 13.5, 6.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#copper", "uv": [4, 7, 4.5, 13], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#copper", "uv": [15, 3, 15.5, 3.5], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#copper", "uv": [6, 10.5, 6.5, 11], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "rodbaseW_geo",
+											"from": [-0.5, -0.5, -0.5],
+											"to": [0.5, 1, 0.5],
+											"rotationOrigin": [-0.5, -0.5, -0.5],
+											"faces": {
+												"north": {"texture": "#iron", "uv": [4.5, 6, 5.5, 7.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#iron", "uv": [5.5, 5, 6.5, 6.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#iron", "uv": [4, 8, 5, 9.5], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#iron", "uv": [10, 9.5, 11, 11], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#iron", "uv": [0, 12, 1, 13], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#iron", "uv": [9.5, 2.5, 10.5, 3.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										}
+									]
+								},
+								{
+									"name": "rodbaseE",
+									"from": [1.5, 21, 0],
+									"to": [1.5, 21, 0],
+									"rotationOrigin": [1.5, 21, 0],
+									"rotationZ": -45,
+									"children": [
+										{
+											"name": "rodE",
+											"from": [-0.3, 1, -0.3],
+											"to": [0.3, 7, 0.3],
+											"rotationOrigin": [0, 1, 0],
+											"faces": {
+												"north": {"texture": "#copper", "uv": [9.5, 4, 10, 10], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#copper", "uv": [2.5, 8.5, 3, 14.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#copper", "uv": [2, 6, 2.5, 12], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#copper", "uv": [2.5, 5, 3, 11], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#copper", "uv": [1.5, 1.5, 2, 2], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#copper", "uv": [14, 3, 14.5, 3.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										},
+										{
+											"name": "rodbaseE_geo",
+											"from": [-0.5, -0.5, -0.5],
+											"to": [0.5, 1, 0.5],
+											"rotationOrigin": [-0.5, -0.5, -0.5],
+											"faces": {
+												"north": {"texture": "#iron", "uv": [1, 12, 2, 13.5], "autoUv": false, "snapUv": false},
+												"east": {"texture": "#iron", "uv": [4, 1, 5, 2.5], "autoUv": false, "snapUv": false},
+												"south": {"texture": "#iron", "uv": [12, 13.5, 13, 15], "autoUv": false, "snapUv": false},
+												"west": {"texture": "#iron", "uv": [10.5, 13.5, 11.5, 15], "autoUv": false, "snapUv": false},
+												"up": {"texture": "#iron", "uv": [8.5, 9.5, 9.5, 10.5], "autoUv": false, "snapUv": false},
+												"down": {"texture": "#iron", "uv": [6, 11.5, 7, 12.5], "rotation": 180, "autoUv": false, "snapUv": false}
+											}
+										}
+									]
+								},
+								{
+									"name": "pole_geo",
+									"from": [-0.5, 0, -0.5],
+									"to": [0.5, 16, 0.5],
+									"rotationOrigin": [-0.5, 0, -0.5],
+									"faces": {
+										"north": {"texture": "#copper", "uv": [6.5, 0, 7.5, 16], "autoUv": false, "snapUv": false},
+										"east": {"texture": "#copper", "uv": [11, 0, 12, 16], "autoUv": false, "snapUv": false},
+										"south": {"texture": "#copper", "uv": [10, 0, 11, 16], "autoUv": false, "snapUv": false},
+										"west": {"texture": "#copper", "uv": [6, 0, 7, 16], "autoUv": false, "snapUv": false},
+										"up": {"texture": "#copper", "uv": [9, 1.5, 10, 2.5], "autoUv": false, "snapUv": false},
+										"down": {"texture": "#copper", "uv": [8.5, 13, 9.5, 14], "rotation": 180, "autoUv": false, "snapUv": false}
+									}
+								}
+							]
+						},
+						{
+							"name": "standS",
+							"from": [-0.5, -0.5, 0.5],
+							"to": [0.5, 1, 2.5],
+							"rotationOrigin": [0, -0.5, 0.5],
+							"faces": {
+								"north": {"texture": "#iron", "uv": [7.5, 8, 8.5, 9.5], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#iron", "uv": [9.5, 1, 11.5, 2.5], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#iron", "uv": [11.5, 13.5, 12.5, 15], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#iron", "uv": [2.5, 8.5, 4.5, 10], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#iron", "uv": [13, 3.5, 14, 5.5], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#iron", "uv": [12.5, 11.5, 13.5, 13.5], "rotation": 180, "autoUv": false, "snapUv": false}
+							}
+						},
+						{
+							"name": "standN",
+							"from": [-0.5, -0.5, -2.5],
+							"to": [0.5, 1, -0.5],
+							"rotationOrigin": [0, -0.5, -0.5],
+							"faces": {
+								"north": {"texture": "#iron", "uv": [7.5, 5.5, 8.5, 7], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#iron", "uv": [9.5, 8, 11.5, 9.5], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#iron", "uv": [2, 6, 3, 7.5], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#iron", "uv": [1, 4.5, 3, 6], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#iron", "uv": [13, 9, 14, 11], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#iron", "uv": [10, 7.5, 11, 9.5], "rotation": 180, "autoUv": false, "snapUv": false}
+							}
+						},
+						{
+							"name": "standW",
+							"from": [-2.5, -0.5, -0.5],
+							"to": [-0.5, 1, 0.5],
+							"rotationOrigin": [-0.5, -0.5, 0],
+							"faces": {
+								"north": {"texture": "#iron", "uv": [2, 10, 4, 11.5], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#iron", "uv": [0, 3.5, 1, 5], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#iron", "uv": [1, 11.5, 3, 13], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#iron", "uv": [14.5, 4.5, 15.5, 6], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#iron", "uv": [8.5, 12, 10.5, 13], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#iron", "uv": [11, 14.5, 13, 15.5], "rotation": 180, "autoUv": false, "snapUv": false}
+							}
+						},
+						{
+							"name": "standE",
+							"from": [0.5, -0.5, -0.5],
+							"to": [2.5, 1, 0.5],
+							"rotationOrigin": [0.5, -0.5, 0],
+							"faces": {
+								"north": {"texture": "#iron", "uv": [11.5, 3.5, 13.5, 5], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#iron", "uv": [12.5, 7.5, 13.5, 9], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#iron", "uv": [10, 5, 12, 6.5], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#iron", "uv": [9, 9.5, 10, 11], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#iron", "uv": [1, 14.5, 3, 15.5], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#iron", "uv": [9, 2, 11, 3], "rotation": 180, "autoUv": false, "snapUv": false}
+							}
+						},
+						{
+							"name": "Base_geo",
+							"from": [-1.5, 0, -1.5],
+							"to": [1.5, 0.5, 1.5],
+							"rotationOrigin": [-1.5, 0, -1.5],
+							"faces": {
+								"north": {"texture": "#device-plate", "uv": [8, 4.5, 8, 4.5], "autoUv": false, "snapUv": false},
+								"east": {"texture": "#device-plate", "uv": [3, 11.5, 6, 12], "autoUv": false, "snapUv": false},
+								"south": {"texture": "#device-plate", "uv": [2.5, 9.5, 5.5, 10], "autoUv": false, "snapUv": false},
+								"west": {"texture": "#device-plate", "uv": [0, 0, 3, 0.5], "autoUv": false, "snapUv": false},
+								"up": {"texture": "#device-plate", "uv": [6, 2.5, 9, 5.5], "autoUv": false, "snapUv": false},
+								"down": {"texture": "#device-plate", "uv": [11, 5, 14, 8], "rotation": 180, "autoUv": false, "snapUv": false}
+							}
+						}
+					]
+				},
+				{
+					"name": "cube",
+					"from": [-1.65625, 30.1875, -1.65625],
+					"to": [1.65625, 33.5, 1.65625],
+					"rotationOrigin": [0, 30.84375, 0],
+					"faces": {
+						"north": {"texture": "#temporal.png", "uv": [0, 0, 3.3125, 3.3125], "autoUv": false, "snapUv": false},
+						"east": {"texture": "#temporal.png", "uv": [0, 0, 3.3125, 3.3125], "autoUv": false, "snapUv": false},
+						"south": {"texture": "#temporal.png", "uv": [0, 0, 3.3125, 3.3125], "autoUv": false, "snapUv": false},
+						"west": {"texture": "#temporal.png", "uv": [0, 0, 3.3125, 3.3125], "autoUv": false, "snapUv": false},
+						"up": {"texture": "#temporal.png", "uv": [0, 0, 3.3125, 3.3125], "autoUv": false, "snapUv": false},
+						"down": {"texture": "#temporal.png", "uv": [0, 0, 3.3125, 3.3125], "autoUv": false, "snapUv": false}
+					}
+				}
+			]
+		}
+	],
+	"animations": []
+}

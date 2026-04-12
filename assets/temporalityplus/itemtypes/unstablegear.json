@@ -1,0 +1,11 @@
+{
+	"code": "unstablegear",
+	"class": "unstablegear",
+	"creativeinventory": {
+		"general": ["*"]
+	},
+	"texture": {
+		"base": "item/unstablegear"
+	},
+	"maxstacksize": 1
+}

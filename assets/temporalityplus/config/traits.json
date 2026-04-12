@@ -1,0 +1,29 @@
+[
+    {
+    "code": "misaligned",
+    "type": "negative",
+    "attributes":{}
+    },
+    {
+    "code": "hunted",
+    "type": "negative",
+    "attributes":{}
+    },
+    {
+    "code": "rusted",
+    "type": "positive",
+    "attributes":{
+        "maxhealthExtraPoints": 10
+        }
+    },
+    {
+    "code": "fromthere",
+    "type": "positive",
+    "attributes":{}
+    },
+    {
+    "code": "knowledge",
+    "type": "positive",
+    "attributes":{}
+    },
+]
